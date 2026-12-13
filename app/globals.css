@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #f6f1e8;
+  --bg-2: #efe4d4;
+  --paper: #fbf7f2;
+  --ink: #241c18;
+  --muted: #5e534c;
+  --line: #e6d9c8;
+  --pine: #1f4e3d;
+  --pine-2: #2c6a54;
+  --gold: #b88a44;
+  --gold-soft: #f4e7cf;
+  --berry: #8b2635;
+  --berry-soft: #f8e6e9;
+  --moss-soft: #e6f0ea;
+  --thread: #f3ebe1;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-pine: var(--pine);
+  --color-pine-2: var(--pine-2);
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-berry: var(--berry);
+  --color-berry-soft: var(--berry-soft);
+  --color-moss-soft: var(--moss-soft);
+  --color-thread: var(--thread);
+  --font-sans: var(--font-outfit), "Avenir Next", "Segoe UI", sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, "Iowan Old Style", serif;
+}
+
+html {
+  background: var(--bg);
+  color-scheme: light;
+}
+
+body {
+  min-height: 100%;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 70% 45% at 0% -10%, rgba(31, 78, 61, 0.08), transparent 60%),
+    radial-gradient(ellipse 50% 40% at 100% 0%, rgba(139, 38, 53, 0.06), transparent 55%);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: #d7ebe0;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--pine);
+  outline-offset: 2px;
+}
